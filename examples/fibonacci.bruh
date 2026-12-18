@@ -1,0 +1,18 @@
+#!/usr/bin/env genz-lang
+
+// exponential time complexity, don't pass n = 50 unless you want to heat your room
+cook fib(n) {
+    vibe check n <= 1 {
+        serve n
+    }
+    serve fib(n - 1) + fib(n - 2)
+}
+
+let him cook i = 0
+hold up i <= 10 {
+    yapping("fib(" + i + ") = " + fib(i))
+    let him cook i = i + 1
+}
+
+// we're done here
+absolute cinema

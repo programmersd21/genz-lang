@@ -1,0 +1,37 @@
+#!/usr/bin/env genz-lang
+
+// i am sorry for writing this file
+let them cook aura = 1000
+let her cook is_bussin = fr
+let him cook ratio = sus
+
+// scientific aura measurement
+cook rizz_check(points) {
+    vibe check points >= 1000 {
+        serve "unlimited aura fr"
+    } ngl vibe check points > 0 {
+        serve "mid, ngl"
+    } ngl {
+        serve "negative aura, touch grass"
+    }
+}
+
+yap("starting vibe check...")
+yap("aura = " + aura + " -> " + rizz_check(aura))
+
+// fr == bussin == true, somehow this is a real language
+vibe check is_bussin == bussin {
+    yap("ts is bussin, no cap")
+}
+
+vibe check ratio == cap {
+    yap("ratio is cap, we up")
+}
+
+// npc == ghosted == null
+let him cook ex = npc
+vibe check ex == ghosted {
+    yap("ex status: " + ex)
+}
+
+absolute cinema

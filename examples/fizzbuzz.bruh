@@ -1,0 +1,22 @@
+#!/usr/bin/env genz-lang
+
+// classic fizzbuzz, gen-z edition. if you fail this in an interview, pack it up
+let him cook i = 1
+
+// loop until 20 because 100 is too much scrolling
+hold up i <= 20 {
+    vibe check i % 15 == 0 {
+        yapping("fizzbuzz")
+    } ngl vibe check i % 3 == 0 {
+        yapping("fizz")
+    } ngl vibe check i % 5 == 0 {
+        yapping("buzz")
+    } ngl {
+        yapping(i)
+    }
+    // no ++ operator, deal with it
+    let him cook i = i + 1
+}
+
+// mic drop
+absolute cinema
