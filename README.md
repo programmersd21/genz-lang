@@ -2,9 +2,9 @@
 
 <table>
   <tr>
-    <td align="center"><img src="assets/meme1.png" width="250" alt="meme1"></td>
-    <td align="center"><img src="assets/meme2.png" width="250" alt="meme2"></td>
-    <td align="center"><img src="assets/meme3.png" width="250" alt="meme3"></td>
+    <td align="center"><img src="assets/meme1.png" alt="meme1"></td>
+    <td align="center"><img src="assets/meme2.png" alt="meme2"></td>
+    <td align="center"><img src="assets/meme3.png" alt="meme3"></td>
   </tr>
 </table>
 
