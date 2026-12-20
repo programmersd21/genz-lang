@@ -1,12 +1,6 @@
 # genz-lang (`.bruh`)
 
-<table>
-  <tr>
-    <td align="center"><img src="assets/meme1.png" alt="meme1"></td>
-    <td align="center"><img src="assets/meme2.png" alt="meme2"></td>
-    <td align="center"><img src="assets/meme3.png" alt="meme3"></td>
-  </tr>
-</table>
+<img src="assets/meme1.png" alt="meme1"> <img src="assets/meme2.png" alt="meme2"> <img src="assets/meme3.png" alt="meme3">
 
 ![blazingly fast](https://img.shields.io/badge/blazingly%20fast-no%20cap-brightgreen)
 ![memory safe](https://img.shields.io/badge/memory%20safe-trust%20me%20bro-blue)
